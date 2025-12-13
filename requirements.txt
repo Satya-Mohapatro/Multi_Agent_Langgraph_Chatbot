@@ -1,0 +1,19 @@
+# Core LLM / tools
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+python-dotenv
+
+# RAG
+faiss-cpu
+pypdf
+
+# Web / HTTP
+requests
+
+# Frontend (later)
+streamlit
+
+# Optional but useful
+tiktoken
